@@ -499,15 +499,13 @@ body {
   width: 100%;
   max-width: 410px;
   height: 100vh;
-  background-color: var(--card-white);
+  background-color: var(--green-deep);
   background-image:
     linear-gradient(
-      160deg,
-      rgba(255, 255, 255, 0.94) 0%,
-      rgba(255, 255, 255, 0.86) 45%,
-      rgba(255, 255, 255, 0.7) 100%
+      rgba(17, 51, 34, 0.25),
+      rgba(17, 51, 34, 0.45)
     ),
-    url('./LoginI.jpg');
+    url('./LoginI.jpeg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -517,6 +515,7 @@ body {
   z-index: 50;
   display: flex;
   flex-direction: column;
+  justify-content: center;
 }
 
 .login-drawer.open {
@@ -524,6 +523,11 @@ body {
 }
 
 .drawer-header {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 2;
   display: flex;
   justify-content: flex-end;
   padding: 1.1rem 1.5rem 0;
@@ -544,7 +548,18 @@ body {
 }
 
 .drawer-body {
-  padding: 0.5rem 2.25rem 1.5rem;
+  margin: 0 1.25rem;
+  padding: 1.5rem 1.5rem 1.75rem;
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+  background-color: rgba(255, 255, 255, 0.95);
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(17, 51, 34, 0.22);
+}
+
+.login-drawer .btn-close-drawer {
+  color: var(--card-white);
+  font-weight: 700;
 }
 
 .drawer-title {
