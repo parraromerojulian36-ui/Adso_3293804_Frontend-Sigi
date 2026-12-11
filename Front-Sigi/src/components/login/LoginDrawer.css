@@ -1,0 +1,124 @@
+.drawer-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 36, 24, 0.45);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+  z-index: 200;
+}
+
+.drawer-overlay.activo {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.drawer-panel {
+  position: fixed;
+  top: 0;
+  right: -400px;
+  width: 380px;
+  max-width: 92vw;
+  height: 100vh;
+  background: #ffffff;
+  box-shadow: -6px 0 24px rgba(0, 0, 0, 0.14);
+  padding: 28px 24px;
+  transition: right 0.28s ease;
+  z-index: 210;
+  display: flex;
+  flex-direction: column;
+}
+
+.drawer-panel.activo {
+  right: 0;
+}
+
+.drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.drawer-header h2 {
+  margin: 0;
+  font-size: 1.15rem;
+  color: #164229;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.btn-cerrar {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  color: #5c6b63;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+.drawer-subtitulo {
+  font-size: 0.86rem;
+  color: #5c6b63;
+  margin: 0 0 20px 0;
+  line-height: 1.4;
+}
+
+.drawer-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.campo-grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.campo-grupo label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #1c2822;
+}
+
+.campo-grupo input {
+  padding: 10px 12px;
+  border: 1px solid #dce3df;
+  border-radius: 8px;
+  font-size: 0.92rem;
+}
+
+.campo-grupo input:focus {
+  outline: none;
+  border-color: #164229;
+}
+
+.drawer-error {
+  margin: 0;
+  padding: 10px 12px;
+  background: #fce8e6;
+  color: #c5221f;
+  border-radius: 6px;
+  font-size: 0.84rem;
+}
+
+.btn-ingresar {
+  margin-top: 6px;
+  background-color: #164229;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 11px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-ingresar:hover:not(:disabled) {
+  background-color: #0f2f1d;
+}
+
+.btn-ingresar:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}

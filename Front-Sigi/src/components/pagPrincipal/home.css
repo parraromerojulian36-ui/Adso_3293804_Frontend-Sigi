@@ -1,0 +1,126 @@
+.sigi-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #dce3df;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.sigi-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.sigi-brand-name {
+  display: block;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: #164229;
+  letter-spacing: 0.4px;
+}
+
+.sigi-brand-sub {
+  display: block;
+  font-size: 0.72rem;
+  color: #5c6b63;
+}
+
+.sigi-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.sigi-nav-btn,
+.sigi-nav-external {
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 6px 2px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #5c6b63;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+  font-family: inherit;
+}
+
+.sigi-nav-btn:hover,
+.sigi-nav-external:hover {
+  color: #164229;
+}
+
+.sigi-nav-btn.active {
+  color: #164229;
+  font-weight: 700;
+  border-bottom-color: #164229;
+}
+
+.sigi-session-box {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.sigi-user-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 12px;
+  border: 1px solid #e2e8e4;
+  border-radius: 8px;
+  background-color: #f9fbfa;
+}
+
+.sigi-user-avatar {
+  font-size: 0.95rem;
+  color: #5c6b63;
+}
+
+.sigi-user-info {
+  line-height: 1.2;
+}
+
+.sigi-user-empresa {
+  display: block;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #1c2822;
+}
+
+.sigi-user-role {
+  font-size: 0.74rem;
+  color: #5c6b63;
+}
+
+.sigi-btn-logout {
+  background-color: #164229;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  padding: 9px 18px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.sigi-btn-logout:hover {
+  background-color: #0f2f1d;
+}
+
+@media (max-width: 960px) {
+  .sigi-navbar {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 14px 20px;
+  }
+}
